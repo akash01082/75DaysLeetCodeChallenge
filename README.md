@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [0997-find-the-town-judge](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0997-find-the-town-judge) |
 | [1046-last-stone-weight](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/1046-last-stone-weight) |
+| [1202-smallest-string-with-swaps](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2574-left-and-right-sum-differences](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0645-set-mismatch/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0904-fruit-into-baskets) |
 | [0997-find-the-town-judge](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0997-find-the-town-judge) |
+| [1202-smallest-string-with-swaps](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0645-set-mismatch](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0645-set-mismatch/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0977-squares-of-a-sorted-array) |
+| [1202-smallest-string-with-swaps](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -114,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0567-permutation-in-string) |
 | [0796-rotate-string](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0796-rotate-string/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -312,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0572-subtree-of-another-tree) |
 | [0733-flood-fill](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0733-flood-fill) |
+| [1202-smallest-string-with-swaps](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -325,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0226-invert-binary-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0733-flood-fill) |
+| [1202-smallest-string-with-swaps](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -377,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0200-number-of-islands) |
+| [1202-smallest-string-with-swaps](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
