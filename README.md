@@ -317,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0572-subtree-of-another-tree) |
 | [0733-flood-fill](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0733-flood-fill) |
 | [1202-smallest-string-with-swaps](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0733-flood-fill) |
 | [1202-smallest-string-with-swaps](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -401,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0133-clone-graph](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0133-clone-graph) |
 | [0997-find-the-town-judge](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0997-find-the-town-judge) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -425,4 +428,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0258-add-digits/) | Easy |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->
