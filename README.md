@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0189-rotate-array/) | Medium |
 | [0200-number-of-islands](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0212-word-search-ii](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0212-word-search-ii) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0189-rotate-array](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0189-rotate-array/) | Medium |
 | [0258-add-digits](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0268-missing-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0728-self-dividing-numbers/) | Easy |
