@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2097-valid-arrangement-of-pairs](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2256-minimum-average-difference](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2256-minimum-average-difference/) | Medium |
 | [2574-left-and-right-sum-differences](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 ## Hash Table
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0560-subarray-sum-equals-k) |
+| [2256-minimum-average-difference](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2256-minimum-average-difference/) | Medium |
 | [2574-left-and-right-sum-differences](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/2574-left-and-right-sum-differences) |
 ## Two Pointers
 | Problem Name | Difficulty |
