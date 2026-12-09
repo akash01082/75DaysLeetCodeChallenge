@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2097-valid-arrangement-of-pairs](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2256-minimum-average-difference/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2574-left-and-right-sum-differences](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 ## Hash Table
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0904-fruit-into-baskets) |
 | [0997-find-the-town-judge](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0997-find-the-town-judge) |
 | [1202-smallest-string-with-swaps](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Divide and Conquer
@@ -373,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0572-subtree-of-another-tree) |
 | [0796-rotate-string](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0796-rotate-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
