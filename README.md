@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0567-permutation-in-string) |
 | [0796-rotate-string](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0796-rotate-string/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2301-match-substring-after-replacement/) | Hard |
