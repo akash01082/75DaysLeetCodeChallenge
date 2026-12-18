@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2574-left-and-right-sum-differences](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0560-subarray-sum-equals-k) |
 | [2256-minimum-average-difference](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2256-minimum-average-difference/) | Medium |
 | [2574-left-and-right-sum-differences](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/2574-left-and-right-sum-differences) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -492,4 +495,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
