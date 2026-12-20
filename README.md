@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Design
 | Problem Name | Difficulty |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
