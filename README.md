@@ -293,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0189-rotate-array/) | Medium |
 | [0258-add-digits](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0319-bulb-switcher/) | Medium |
 | [0728-self-dividing-numbers](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0728-self-dividing-numbers/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -515,4 +516,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
