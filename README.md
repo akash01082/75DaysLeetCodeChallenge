@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0704-binary-search](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0875-koko-eating-bananas) |
+| [1201-ugly-number-iii](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1201-ugly-number-iii/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0319-bulb-switcher/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0728-self-dividing-numbers](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0728-self-dividing-numbers/) | Easy |
+| [1201-ugly-number-iii](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1201-ugly-number-iii/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3894-traffic-signal-color](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3894-traffic-signal-color/) | Easy |
@@ -513,6 +515,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/0258-add-digits/) | Easy |
+| [1201-ugly-number-iii](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1201-ugly-number-iii/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -546,4 +549,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1201-ugly-number-iii/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
