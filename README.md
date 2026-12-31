@@ -484,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0133-clone-graph) |
 | [0997-find-the-town-judge](https://github.com/akash01082/75Days_LeetCode_Challenge/tree/master/0997-find-the-town-judge) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/akash01082/75DaysLeetCodeChallenge/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Z Algorithm
